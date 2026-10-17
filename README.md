@@ -20,8 +20,9 @@ The HUD shows the current score and Gold Orb progress. Collect all five required
 
 | Collecting orbs | Gate unlocked |
 |:---:|:---:|
-| ![Score progress with the gate closed](docs/images/score-progress-and-closed-gate.png) | ![Gate opened after collecting the required orbs](docs/images/gate-opened-after-orb-collection.png) |
+| <img src="docs/images/score-progress-and-closed-gate.png" alt="Collecting orbs" width="350"> | <img src="docs/images/gate-opened-after-orb-collection.png" alt="Gate unlocked" width="350"> |
 | The gate stays closed while the objective is incomplete. | Collecting all five required Gold Orbs opens the gate. |
+
 
 | Obstacle course | Final area |
 |:---:|:---:|
