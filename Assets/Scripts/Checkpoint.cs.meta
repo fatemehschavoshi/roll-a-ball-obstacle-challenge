@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ea9142f0158c6bf4f931edae4391e377
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - point: {instanceID: 0}
+  - sfx: {fileID: 8300000, guid: 6be2b1ec1e7c904408b4a48b5a73e9fd, type: 3}
+  - vfxOnHit: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

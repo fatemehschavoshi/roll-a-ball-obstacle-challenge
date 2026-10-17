@@ -1,0 +1,36 @@
+# Unity - Generated Files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Builds
+[Bb]uild/
+[Bb]uilds/
+
+# IDE Settings
+.vs/
+.vscode/
+.idea/
+
+# Generated IDE Files
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini

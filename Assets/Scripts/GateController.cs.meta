@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 76947f804fcf2bf4687a3944d62f0181
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - gateMesh: {instanceID: 0}
+  - sfxOpen: {fileID: 8300000, guid: c51deed9e14a0834c8cecf25add28b77, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
